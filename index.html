@@ -8,22 +8,24 @@
 <meta name="author" content="Ceci Lim Chin Chyee"/>
 <meta name="theme-color" content="#0c1720"/>
 <meta name="format-detection" content="telephone=no"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 132'%3E%3Crect width='100' height='132' fill='%230c1720'/%3E%3Ctext x='4' y='84' font-family='Georgia,serif' font-size='84' font-weight='300' fill='%23c8982a'%3EC%3C/text%3E%3Ctext x='26' y='112' font-family='Georgia,serif' font-size='84' font-weight='300' fill='%23c8982a'%3EL%3C/text%3E%3C/svg%3E"/>
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 132'%3E%3Crect width='100' height='132' fill='%230c1720'/%3E%3Ctext x='4' y='84' font-family='Georgia,serif' font-size='84' font-weight='300' fill='%23c8982a'%3EC%3C/text%3E%3Ctext x='26' y='112' font-family='Georgia,serif' font-size='84' font-weight='300' fill='%23c8982a'%3EL%3C/text%3E%3C/svg%3E"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Ceci Lim"/>
 <meta property="og:title" content="Ceci Lim — Group Leader, PropNex Realty KLCC"/>
 <meta property="og:description" content="KLCC luxury property advisory — buying, selling, leasing and investment strategy, backed by 13 years of market data and RM 233M+ in transacted GDV."/>
-<meta property="og:image" content="ceci_opt.jpg"/>
+<meta property="og:image" content="/ceci_opt.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Ceci Lim — Group Leader, PropNex Realty KLCC"/>
 <meta name="twitter:description" content="KLCC luxury property advisory — buying, selling, leasing and investment strategy."/>
-<meta name="twitter:image" content="ceci_opt.jpg"/>
-<link rel="preload" as="image" href="assets/img/hero-klcc-poster.jpg?v=3"/>
-<link rel="preload" as="video" href="assets/video/hero-klcc.mp4?v=3" type="video/mp4"/>
-<link href="assets/fonts/fonts.css" rel="stylesheet"/>
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<meta name="twitter:image" content="/ceci_opt.jpg"/>
+<link rel="preload" as="image" href="/assets/img/hero-klcc-poster.jpg?v=3"/>
+<link rel="preload" as="video" href="/assets/video/hero-klcc.mp4?v=3" type="video/mp4"/>
+<link href="/assets/fonts/fonts.css" rel="stylesheet"/>
+<script src="/assets/vendor/gsap.min.js"></script>
+<script src="/assets/vendor/ScrollTrigger.min.js"></script>
 <style>
 :root{
   --w:#fff;--snow:#f8f5f0;--pearl:#f0ebe2;
@@ -494,7 +496,7 @@ nav:not(.glass-light) .nav-cta:hover{background:#fff;color:var(--gold);border-co
   min-height:80vh;display:flex;align-items:center;justify-content:center;
   background:#0a1520;
 }
-.testi-bg{position:absolute;inset:0;background:url('assets/img/css-bg-1.jpg') center/cover;opacity:.18;}
+.testi-bg{position:absolute;inset:0;background:url('/assets/img/css-bg-1.jpg') center/cover;opacity:.18;}
 .testi-inner{position:relative;z-index:1;text-align:center;padding:80px 60px;max-width:920px;}
 .testi-stars{display:flex;justify-content:center;gap:4px;margin-bottom:28px;color:var(--g2);font-size:.8rem;letter-spacing:5px;}
 .testi-q{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3vw,2.8rem);font-weight:300;font-style:italic;color:#fff;line-height:1.6;margin-bottom:36px;}
@@ -588,6 +590,12 @@ nav:not(.glass-light) .nav-cta:hover{background:#fff;color:var(--gold);border-co
 .eq-ci-icon{width:40px;height:40px;flex-shrink:0;border:1px solid var(--ln);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);}
 .eq-ci-text{font-size:1rem;color:var(--soft);}
 .eq-form{width:100%;display:flex;flex-direction:column;gap:10px;}
+.eq-status{min-height:1.4em;font-size:.92rem;line-height:1.5;color:var(--soft);}
+.eq-status.ok{color:#2f6b45;}
+.eq-status.err{color:#a03a2c;}
+.eq-status a{color:inherit;text-decoration:underline;}
+.eq-ff .eq-bad{border-color:#a03a2c;}
+.eq-submit[disabled]{opacity:.6;pointer-events:none;}
 .eq-ff{display:flex;flex-direction:column;gap:7px;}
 .eq-ff label{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);}
 .eq-ff input,.eq-ff select,.eq-ff textarea{font-family:'Jost',sans-serif;font-size:1rem;padding:16px 20px;border:1px solid var(--ln);border-radius:10px;background:var(--snow);color:var(--ink);outline:none;transition:border-color .3s;}
@@ -605,7 +613,7 @@ nav:not(.glass-light) .nav-cta:hover{background:#fff;color:var(--gold);border-co
 #p-enquire{overflow:hidden !important;}
 .eq-grid{display:grid;grid-template-columns:1fr 1fr;height:100vh;}
 .eq-left{position:relative;overflow:hidden;}
-.eq-bg{position:absolute;inset:0;background:url('assets/img/css-bg-2.jpg') center/cover;opacity:.2;}
+.eq-bg{position:absolute;inset:0;background:url('/assets/img/css-bg-2.jpg') center/cover;opacity:.2;}
 .eq-info{position:relative;z-index:1;padding:100px 56px 60px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,var(--snow),var(--pearl));height:100%;}
 .eq-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,4.5vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin:10px 0 18px;}
 .eq-h2 em{font-style:italic;color:var(--gold);}
@@ -1299,7 +1307,7 @@ document.addEventListener('error',function(e){
   var t=e.target;
   if(t&&t.tagName==='IMG'&&!t.dataset.fbk){
     t.dataset.fbk='1';
-    t.src='assets/img/generic-placeholder.svg';
+    t.src='/assets/img/generic-placeholder.svg';
   }
 },true);
 /* If GSAP ever fails to load, reveal the site instead of hanging on the loader. */
@@ -1376,7 +1384,7 @@ window.addEventListener('DOMContentLoaded',function(){
 <div id="hL2" style="position:absolute;top:0;left:50%;width:100%;height:100%;
            will-change:transform;pointer-events:none;transform:translateX(-50%);
            transform-origin:center center;">
-        <video autoplay muted loop playsinline preload="auto" data-hq="assets/video/hero-klcc-hd.mp4?v=3" poster="assets/img/hero-klcc-poster.jpg?v=3" style="width:100%;height:100%;object-fit:cover;display:block;"><source src="assets/video/hero-klcc.mp4?v=3" type="video/mp4"/></video>
+        <video autoplay muted loop playsinline preload="auto" data-hq="/assets/video/hero-klcc-hd.mp4?v=3" poster="/assets/img/hero-klcc-poster.jpg?v=3" style="width:100%;height:100%;object-fit:cover;display:block;"><source src="/assets/video/hero-klcc.mp4?v=3" type="video/mp4"/></video>
       </div>
 <div id="hL3" style="position:absolute;bottom:0;left:0;right:0;height:45%;
            pointer-events:none;will-change:transform;">
@@ -1480,7 +1488,7 @@ window.addEventListener('DOMContentLoaded',function(){
 <div class="ceci-about">
   <div class="ca-sticky">
     <div class="ca-img-wrap">
-      <img src="assets/img/ceci-about.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/>
+      <img src="/assets/img/ceci-about.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/>
     </div>
     <div class="ca-overlay"></div>
     <div class="ca-dim"></div>
@@ -1509,7 +1517,7 @@ window.addEventListener('DOMContentLoaded',function(){
   </div>
   <div class="wc-grid">
     <div class="wc-card">
-      <div class="wc-card-bg"><img src="assets/img/1280px-Kuala_Lumpur_skyline-c083d12d.jpg" alt="Market Intelligence — KL Skyline" loading="lazy" decoding="async"/></div>
+      <div class="wc-card-bg"><img src="/assets/img/1280px-Kuala_Lumpur_skyline-c083d12d.jpg" alt="Market Intelligence — KL Skyline" loading="lazy" decoding="async"/></div>
       <div class="wc-card-content">
         <div class="wc-h">Market<br>Intelligence</div>
         <div class="wc-p">Thirteen years of data, relationships, and instinct mean Ceci sees opportunities others miss — including quiet off-market opportunities.</div>
@@ -1517,7 +1525,7 @@ window.addEventListener('DOMContentLoaded',function(){
       </div>
     </div>
     <div class="wc-card">
-      <div class="wc-card-bg"><img src="assets/img/1280px-Petronas_Panorama_II-21dda643.jpg" alt="New Launch Project Marketing — KLCC Petronas Towers" loading="lazy" decoding="async"/></div>
+      <div class="wc-card-bg"><img src="/assets/img/1280px-Petronas_Panorama_II-21dda643.jpg" alt="New Launch Project Marketing — KLCC Petronas Towers" loading="lazy" decoding="async"/></div>
       <div class="wc-card-content">
         <div class="wc-h">New Launch<br>Project Marketing</div>
         <div class="wc-p">Focused on KLCC's prime addresses — early access to new launches, developer pricing, detailed project analysis, and end-to-end marketing support.</div>
@@ -1525,7 +1533,7 @@ window.addEventListener('DOMContentLoaded',function(){
       </div>
     </div>
     <div class="wc-card">
-      <div class="wc-card-bg"><img src="assets/img/photo-1738168279272-c08d6dd22002-bce7e13f.jpg" alt="Sub-sale, Rental &amp; Leasing" loading="lazy" decoding="async"/></div>
+      <div class="wc-card-bg"><img src="/assets/img/photo-1738168279272-c08d6dd22002-bce7e13f.jpg" alt="Sub-sale, Rental &amp; Leasing" loading="lazy" decoding="async"/></div>
       <div class="wc-card-content">
         <div class="wc-h">Sub-sale, Rental<br>&amp; Leasing</div>
         <div class="wc-p">End-to-end sub-sale, rental, and leasing services — from tenant sourcing and market comparison to tenancy agreements and handover support.</div>
@@ -1533,7 +1541,7 @@ window.addEventListener('DOMContentLoaded',function(){
       </div>
     </div>
     <div class="wc-card">
-      <div class="wc-card-bg"><img src="assets/img/photo-1766937754720-4d30de201fd1-a34a1951.jpg" alt="Property Investment Advisory" loading="lazy" decoding="async"/></div>
+      <div class="wc-card-bg"><img src="/assets/img/photo-1766937754720-4d30de201fd1-a34a1951.jpg" alt="Property Investment Advisory" loading="lazy" decoding="async"/></div>
       <div class="wc-card-content">
         <div class="wc-h">Property<br>Investment Advisory</div>
         <div class="wc-p">Strategic guidance on property investment with data-driven analysis, rental yield optimization, and long-term portfolio growth strategies.</div>
@@ -1550,7 +1558,7 @@ window.addEventListener('DOMContentLoaded',function(){
   </div>
   <div class="bsr-rows">
     <div class="bsr-row" data-page="properties">
-      <div class="bsr-row-bg"><img src="assets/img/photo-1738168246881-40f35f8aba0a-1bd35b7b.jpg" alt="" loading="lazy" decoding="async"/></div>
+      <div class="bsr-row-bg"><img src="/assets/img/photo-1738168246881-40f35f8aba0a-1bd35b7b.jpg" alt="" loading="lazy" decoding="async"/></div>
       <div class="bsr-row-num">1</div>
       <div class="bsr-row-text">
         <div class="bsr-row-tag">Acquisition</div>
@@ -1560,7 +1568,7 @@ window.addEventListener('DOMContentLoaded',function(){
       <div class="bsr-row-arrow">&rarr;</div>
     </div>
     <div class="bsr-row" data-page="enquire">
-      <div class="bsr-row-bg"><img src="assets/img/photo-1728049006339-1cc328a28ab0-1aafa49a.jpg" alt="" loading="lazy" decoding="async"/></div>
+      <div class="bsr-row-bg"><img src="/assets/img/photo-1728049006339-1cc328a28ab0-1aafa49a.jpg" alt="" loading="lazy" decoding="async"/></div>
       <div class="bsr-row-num">2</div>
       <div class="bsr-row-text">
         <div class="bsr-row-tag">Disposition</div>
@@ -1570,7 +1578,7 @@ window.addEventListener('DOMContentLoaded',function(){
       <div class="bsr-row-arrow">&rarr;</div>
     </div>
     <div class="bsr-row" data-page="properties">
-      <div class="bsr-row-bg"><img src="assets/img/photo-1713832139688-79676097edde-8e528272.jpg" alt="" loading="lazy" decoding="async"/></div>
+      <div class="bsr-row-bg"><img src="/assets/img/photo-1713832139688-79676097edde-8e528272.jpg" alt="" loading="lazy" decoding="async"/></div>
       <div class="bsr-row-num">3</div>
       <div class="bsr-row-text">
         <div class="bsr-row-tag">Leasing</div>
@@ -1580,7 +1588,7 @@ window.addEventListener('DOMContentLoaded',function(){
       <div class="bsr-row-arrow">&rarr;</div>
     </div>
     <div class="bsr-row" data-page="enquire">
-      <div class="bsr-row-bg"><img src="assets/img/team-gala-1.jpg" alt="Ceci Lim Realty team" loading="lazy" decoding="async"/></div>
+      <div class="bsr-row-bg"><img src="/assets/img/team-gala-1.jpg" alt="Ceci Lim Realty team" loading="lazy" decoding="async"/></div>
       <div class="bsr-row-num">4</div>
       <div class="bsr-row-text">
         <div class="bsr-row-tag">Consultation</div>
@@ -1641,7 +1649,7 @@ window.addEventListener('DOMContentLoaded',function(){
     <div class="rx">
       <article class="rx-case">
         <div class="rx-media">
-          <img src="assets/img/pavilion-square-02-skypool.jpg" alt="Pavilion Square rooftop infinity pool" loading="lazy" decoding="async"/>
+          <img src="/assets/img/pavilion-square-02-skypool.jpg" alt="Pavilion Square rooftop infinity pool" loading="lazy" decoding="async"/>
           <span class="rx-idx" aria-hidden="true">01</span>
           <span class="rx-media-tag">Pavilion Square &middot; Bukit Bintang</span>
         </div>
@@ -1658,7 +1666,7 @@ window.addEventListener('DOMContentLoaded',function(){
       </article>
       <article class="rx-case rx-case--rev">
         <div class="rx-media">
-          <img src="assets/img/trx_4-9efad41f.jpg" alt="TRX Residences, Tun Razak Exchange" loading="lazy" decoding="async"/>
+          <img src="/assets/img/trx_4-9efad41f.jpg" alt="TRX Residences, Tun Razak Exchange" loading="lazy" decoding="async"/>
           <span class="rx-idx" aria-hidden="true">02</span>
           <span class="rx-media-tag">TRX &amp; Core Residence</span>
         </div>
@@ -1702,7 +1710,7 @@ window.addEventListener('DOMContentLoaded',function(){
       <div class="man-stat man-stat--lead"><div class="man-stat-n">457+</div><div class="man-stat-l">Properties<br>Sold</div><div class="man-stat-note">Across KLCC&rsquo;s signature residences</div></div>
       <div class="man-aw">
         <div class="man-aw-glow" aria-hidden="true"></div>
-        <div class="man-aw-mark"><img src="assets/awards/award-1.png" alt="National Real Estate Awards recipient badge" width="313" height="360" loading="lazy" decoding="async"/></div>
+        <div class="man-aw-mark"><img src="/assets/awards/award-1.png" alt="National Real Estate Awards recipient badge" width="313" height="360" loading="lazy" decoding="async"/></div>
         <div class="man-aw-body">
           <div class="man-aw-t">State REN <br>of the Year</div>
           <div class="man-aw-sub">Residential &middot; Wilayah Persekutuan</div>
@@ -1711,7 +1719,7 @@ window.addEventListener('DOMContentLoaded',function(){
       </div>
       <div class="man-aw">
         <div class="man-aw-glow" aria-hidden="true"></div>
-        <div class="man-aw-mark"><img src="assets/awards/award-2.png" alt="MIEA Million Dollar Achiever medal" width="360" height="360" loading="lazy" decoding="async"/></div>
+        <div class="man-aw-mark"><img src="/assets/awards/award-2.png" alt="MIEA Million Dollar Achiever medal" width="360" height="360" loading="lazy" decoding="async"/></div>
         <div class="man-aw-body">
           <div class="man-aw-t">Million Dollar <br>Achiever</div>
           <div class="man-aw-sub">Malaysian Institute of Estate Agents</div>
@@ -1729,14 +1737,14 @@ window.addEventListener('DOMContentLoaded',function(){
       </div>
     </div>
     <figure class="man-stage rv">
-      <picture><source media="(max-width:640px)" srcset="assets/img/ceci-award-stage-m.jpg"/><img src="assets/img/ceci-award-stage.jpg" alt="Ceci Lim on stage receiving State REN of the Year 2026 at the National Real Estate Awards" width="2400" height="1078" loading="lazy" decoding="async"/></picture>
+      <picture><source media="(max-width:640px)" srcset="/assets/img/ceci-award-stage-m.jpg"/><img src="/assets/img/ceci-award-stage.jpg" alt="Ceci Lim on stage receiving State REN of the Year 2026 at the National Real Estate Awards" width="2400" height="1078" loading="lazy" decoding="async"/></picture>
       <figcaption><span class="man-stage-k">On stage &middot; National Real Estate Awards 2026</span><span class="man-stage-t">State REN of the Year, <em>Kuala Lumpur</em></span></figcaption>
     </figure>
     <div class="man-posters">
-      <button type="button" class="man-poster rv" onclick="openJnLightbox('assets/img/ceci-poster-ren-cover.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="assets/img/ceci-poster-ren-cover.jpg" alt="Ceci Lim cover poster: State REN of the Year, Residential (Wilayah Persekutuan)" width="904" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">Cover</span><span class="man-poster-t">State REN of the Year</span></button>
-      <button type="button" class="man-poster rv" onclick="openJnLightbox('assets/img/ceci-poster-mmda-cover.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="assets/img/ceci-poster-mmda-cover.jpg" alt="Ceci Lim cover poster: MIEA Million Dollar Achiever" width="914" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">Cover</span><span class="man-poster-t">Million Dollar Achiever</span></button>
-      <button type="button" class="man-poster rv" onclick="openJnLightbox('assets/img/ceci-poster-ren-letter.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="assets/img/ceci-poster-ren-letter.jpg" alt="State REN of the Year 2026 poster with Ceci Lim&rsquo;s message" width="910" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">In her words</span><span class="man-poster-t">State REN of the Year 2026</span></button>
-      <button type="button" class="man-poster rv" onclick="openJnLightbox('assets/img/ceci-poster-mmda-letter.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="assets/img/ceci-poster-mmda-letter.jpg" alt="MIEA Million Dollar Achievers 2026 poster with Ceci Lim&rsquo;s message" width="902" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">In her words</span><span class="man-poster-t">MIEA Million Dollar Achiever 2026</span></button>
+      <button type="button" class="man-poster rv" onclick="openJnLightbox('/assets/img/ceci-poster-ren-cover.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="/assets/img/ceci-poster-ren-cover.jpg" alt="Ceci Lim cover poster: State REN of the Year, Residential (Wilayah Persekutuan)" width="904" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">Cover</span><span class="man-poster-t">State REN of the Year</span></button>
+      <button type="button" class="man-poster rv" onclick="openJnLightbox('/assets/img/ceci-poster-mmda-cover.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="/assets/img/ceci-poster-mmda-cover.jpg" alt="Ceci Lim cover poster: MIEA Million Dollar Achiever" width="914" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">Cover</span><span class="man-poster-t">Million Dollar Achiever</span></button>
+      <button type="button" class="man-poster rv" onclick="openJnLightbox('/assets/img/ceci-poster-ren-letter.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="/assets/img/ceci-poster-ren-letter.jpg" alt="State REN of the Year 2026 poster with Ceci Lim&rsquo;s message" width="910" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">In her words</span><span class="man-poster-t">State REN of the Year 2026</span></button>
+      <button type="button" class="man-poster rv" onclick="openJnLightbox('/assets/img/ceci-poster-mmda-letter.jpg',this.querySelector('img').alt)"><span class="man-poster-img"><img src="/assets/img/ceci-poster-mmda-letter.jpg" alt="MIEA Million Dollar Achievers 2026 poster with Ceci Lim&rsquo;s message" width="902" height="1280" loading="lazy" decoding="async"/></span><span class="man-poster-k">In her words</span><span class="man-poster-t">MIEA Million Dollar Achiever 2026</span></button>
     </div>
     <p class="man-honours rv">First place, <em>Top Luxury Project 2025</em> for Pavilion Square. A <em>PropNex Millionaire</em> with a <em>million&#8209;ringgit team</em> behind her, and featured in <em>EdgeProp&rsquo;s Realtors&rsquo; Roundtable</em>.</p>
     <div class="man-cta-row">
@@ -1782,44 +1790,44 @@ window.addEventListener('DOMContentLoaded',function(){
   <div class="ls-layout">
     <div class="ls-track-wrap">
       <div class="ls-track" id="lsTrack">
-      <div class="pc" onclick="openListing(6)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/tunku-01-exterior.jpg,assets/img/tunku-06-villa.jpg,assets/img/tunku-07-kitchen.jpg">
+      <div class="pc" onclick="openListing(6)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/tunku-01-exterior.jpg,/assets/img/tunku-06-villa.jpg,/assets/img/tunku-07-kitchen.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/tunku-01-exterior.jpg" alt="Lagenda Tunku, Bukit Tunku" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/tunku-01-exterior.jpg" alt="Lagenda Tunku, Bukit Tunku" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Freehold Villas &middot; Bukit Tunku</div><div class="pname">Lagenda Tunku<br>Villa Gemilang</div><div class="pprice">26 Jalan Tunku, Bukit Tunku</div><div class="pdet-hover"><span class="pd-pill">Freehold</span><span class="pd-pill">7 Villas</span><span class="pd-pill">11,260 – 13,272 sqft</span></div></div>
       </div></div>
-      <div class="pc" onclick="openListing(1)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/pavilion-square-01-tower.jpg,assets/img/pavilion-square-02-skypool.jpg,assets/img/pavilion-square-03-skygarden.jpg">
+      <div class="pc" onclick="openListing(1)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/pavilion-square-01-tower.jpg,/assets/img/pavilion-square-02-skypool.jpg,/assets/img/pavilion-square-03-skygarden.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/pavilion-square-01-tower.jpg" alt="Pavilion Square" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/pavilion-square-01-tower.jpg" alt="Pavilion Square" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Branded Residence &middot; Bukit Bintang</div><div class="pname">Pavilion Square<br>Residences</div><div class="pprice">Jalan Raja Chulan, Bukit Bintang</div><div class="pdet-hover"><span class="pd-pill">Leasehold</span><span class="pd-pill">2028</span><span class="pd-pill">504 – 1,272 sqft</span></div></div>
       </div></div>
-      <div class="pc" onclick="openListing(2)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg,assets/img/Ritz-Carlton-Resdences-Type-Hanna-31-qq7z1zxmwwcgfcbfovctx64-de86ddde.jpg,assets/img/RCR_Lobby-b17ee625.jpg">
+      <div class="pc" onclick="openListing(2)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg,/assets/img/Ritz-Carlton-Resdences-Type-Hanna-31-qq7z1zxmwwcgfcbfovctx64-de86ddde.jpg,/assets/img/RCR_Lobby-b17ee625.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Branded Residence &middot; Golden Triangle</div><div class="pname">The Ritz-Carlton<br>Residences</div><div class="pprice">Jalan Sultan Ismail, KLCC</div><div class="pdet-hover"><span class="pd-pill">Freehold</span><span class="pd-pill">2017</span><span class="pd-pill">1,023 – 2,960 sqft</span></div></div>
       </div></div>
-      <div class="pc" onclick="openListing(3)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/KUA_146_original-3f8f8b2b.jpg,assets/img/KUA_166_original-5aa5f50f.jpg,assets/img/KLP_001_original-9c94a8af.jpg">
+      <div class="pc" onclick="openListing(3)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/KUA_146_original-3f8f8b2b.jpg,/assets/img/KUA_166_original-5aa5f50f.jpg,/assets/img/KLP_001_original-9c94a8af.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/KUA_146_original-3f8f8b2b.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/KUA_146_original-3f8f8b2b.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Branded Residence &middot; KLCC</div><div class="pname">Four Seasons<br>Private Residences</div><div class="pprice">145 Jalan Ampang, KLCC</div><div class="pdet-hover"><span class="pd-pill">Freehold</span><span class="pd-pill">2018</span><span class="pd-pill">2,271 – 3,670 sqft</span></div></div>
       </div></div>
-      <div class="pc" onclick="openListing(4)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/trx_1-882cb621.jpg,assets/img/trx_3-975d286c.jpg,assets/img/trx_2-d57aa09b.jpg">
+      <div class="pc" onclick="openListing(4)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/trx_1-882cb621.jpg,/assets/img/trx_3-975d286c.jpg,/assets/img/trx_2-d57aa09b.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/trx_1-882cb621.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/trx_1-882cb621.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Integrated Master-Plan &middot; TRX</div><div class="pname">TRX Residences</div><div class="pprice">Tun Razak Exchange</div><div class="pdet-hover"><span class="pd-pill">Freehold</span><span class="pd-pill">2024</span><span class="pd-pill">474 – 1,636 sqft</span></div></div>
       </div></div>
-      <div class="pc" onclick="openListing(5)" style="cursor:pointer;"><div class="pv" data-imgs="assets/img/Image1-893x1024-a631704b.jpg,assets/img/Image5-893x1024-7c0d9e18.webp,assets/img/TheCourtYard-c443876c.jpg">
+      <div class="pc" onclick="openListing(5)" style="cursor:pointer;"><div class="pv" data-imgs="/assets/img/Image1-893x1024-a631704b.jpg,/assets/img/Image5-893x1024-7c0d9e18.webp,/assets/img/TheCourtYard-c443876c.jpg">
         <div class="pv-dots"><span class="pv-dot active"></span><span class="pv-dot"></span><span class="pv-dot"></span></div>
-        <img src="assets/img/Image1-893x1024-a631704b.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
+        <img src="/assets/img/Image1-893x1024-a631704b.jpg" alt="" class="pc-layer" data-layer="a" style="z-index:1;" loading="lazy" decoding="async"/>
         <img src="" alt="" class="pc-layer" data-layer="b" style="z-index:2;transform:translateX(100%);" loading="lazy" decoding="async"/>
         <div class="pover"></div>
         <div class="pinfo"><div class="ptag">Integrated Mixed-Use &middot; Damansara Heights</div><div class="pname">Pavilion<br>Damansara Heights</div><div class="pprice">Jalan Damanlela, Damansara Heights</div><div class="pdet-hover"><span class="pd-pill">Freehold</span><span class="pd-pill">Phase 1: 2023</span><span class="pd-pill">452 – 4,090 sqft</span></div></div>
@@ -1842,11 +1850,11 @@ window.addEventListener('DOMContentLoaded',function(){
     <h2 class="rv" style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,4.2vw,4rem);font-weight:300;color:#fff;line-height:1.1;margin-bottom:24px;">The Story Behind<br><em style="color:var(--gold);font-style:italic;">Ceci Lim</em></h2>
     <p class="rv" style="max-width:620px;margin:0 auto 56px;color:rgba(255,255,255,.6);font-size:.95rem;line-height:1.9;font-weight:300;">Thirteen years in the making — a journey built on trust, discretion, and an unwavering commitment to excellence. Hear the story from Ceci herself.</p>
     <div class="founder-video rv" style="position:relative;max-width:1100px;margin:0 auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5);background:#111;">
-      <video id="founderVideo" controls preload="none" poster="assets/img/founder-poster.jpg" style="width:100%;height:100%;object-fit:cover;display:block;background:#000;">
-        <source src="assets/video/team-recruitment.mp4" type="video/mp4"/>
+      <video id="founderVideo" controls preload="none" poster="/assets/img/founder-poster.jpg" style="width:100%;height:100%;object-fit:cover;display:block;background:#000;">
+        <source src="/assets/video/team-recruitment.mp4" type="video/mp4"/>
         Your browser does not support the video tag.
       </video>
-      <div id="founderPlayOverlay" onclick="var v=document.getElementById('founderVideo');if(window.vidPick){var so=v.querySelector('source'),w=vidPick('assets/video/team-recruitment.mp4');if(so&&so.getAttribute('src')!==w){so.setAttribute('src',w);v.load();}}v.play();this.style.opacity='0';this.style.pointerEvents='none';" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;cursor:pointer;background:linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,.15));transition:opacity .3s;">
+      <div id="founderPlayOverlay" onclick="var v=document.getElementById('founderVideo');if(window.vidPick){var so=v.querySelector('source'),w=vidPick('/assets/video/team-recruitment.mp4');if(so&&so.getAttribute('src')!==w){so.setAttribute('src',w);v.load();}}v.play();this.style.opacity='0';this.style.pointerEvents='none';" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;cursor:pointer;background:linear-gradient(to top,rgba(0,0,0,.5),rgba(0,0,0,.15));transition:opacity .3s;">
         <div style="width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;transition:transform .3s,background .3s;">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M8 5v14l11-7L8 5z" fill="#fff"/></svg>
         </div>
@@ -1856,7 +1864,7 @@ window.addEventListener('DOMContentLoaded',function(){
 </div>
 
 <div class="cta-banner">
-  <div class="cta-banner-bg" data-nav-theme="dark"><img src="assets/img/team-gala-3.jpg" alt="Ceci Lim and team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/></div>
+  <div class="cta-banner-bg" data-nav-theme="dark"><img src="/assets/img/team-gala-3.jpg" alt="Ceci Lim and team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/></div>
   <div class="cta-banner-inner">
     <h2 class="rv">Build Your Career<br>With <em>Ceci Lim</em></h2>
     <span class="rv" style="font-size:.78rem;letter-spacing:.44em;text-transform:uppercase;color:var(--gp);">Join Malaysia's Leading Luxury Team</span>
@@ -1872,7 +1880,7 @@ window.addEventListener('DOMContentLoaded',function(){
       <div><div class="fl-name">Ceci Lim</div><div class="fl-sub">Group Leader · PropNex Realty KLCC</div></div>
     </div>
     <ul class="flinks"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="join">Join Us</a></li><li><a href="#" data-page="properties">Properties</a></li><li><a href="#" data-page="partners">Partners</a></li></ul>
-    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
     <div class="fcopy">© 2026 Ceci Lim · PropNex Realty KLCC. All rights reserved.</div>
     <div class="flegal"><span>Ceci Lim Chin Chyee &middot; REN 12935</span><span>PropNex Realty Sdn. Bhd. E (1) 1800/1</span><span>Home KLCC Property Consultant Sdn. Bhd. 202001039349 (1395670-W)</span></div>
   </footer>
@@ -1894,7 +1902,7 @@ window.addEventListener('DOMContentLoaded',function(){
   <footer>
     <div class="fl-w"><svg width="18" height="24" viewBox="0 0 100 132" fill="none"><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="0" y="88" letter-spacing="-4">C</text><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="24" y="88" letter-spacing="-4" transform="translate(0,31)">L</text></svg><div><div class="fl-name">Ceci Lim</div><div class="fl-sub">Group Leader · PropNex Realty KLCC</div></div></div>
     <ul class="flinks"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="join">Join Us</a></li><li><a href="#" data-page="properties">Properties</a></li><li><a href="#" data-page="partners">Partners</a></li></ul>
-    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
     <div class="fcopy">© 2026 Ceci Lim · PropNex Realty KLCC. All rights reserved.</div>
     <div class="flegal"><span>Ceci Lim Chin Chyee &middot; REN 12935</span><span>PropNex Realty Sdn. Bhd. E (1) 1800/1</span><span>Home KLCC Property Consultant Sdn. Bhd. 202001039349 (1395670-W)</span></div>
   </footer>
@@ -1902,7 +1910,7 @@ window.addEventListener('DOMContentLoaded',function(){
 <div class="page" id="p-listing">
   <!-- Hero -->
   <div class="lst-hero">
-    <img class="lst-hero-img" id="lstHeroImg" src="assets/img/photo-1600596542815-ffad4c1539a9-34aabeb1.jpg" alt="" loading="lazy" decoding="async"/>
+    <img class="lst-hero-img" id="lstHeroImg" src="/assets/img/photo-1600596542815-ffad4c1539a9-34aabeb1.jpg" alt="" loading="lazy" decoding="async"/>
     <div class="lst-hero-ov"></div>
     <button class="lst-back" onclick="goTo('properties')">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><polyline points="12 5 5 12 12 19"/></svg>
@@ -1947,17 +1955,17 @@ window.addEventListener('DOMContentLoaded',function(){
   <!-- Body: photos left, about right (sticky) -->
   <div class="lst-body">
     <div class="lst-photos">
-      <img class="lst-photo-main" src="assets/img/photo-1560448204-e02f11c3d0e2-d038d967.jpg" alt="" loading="lazy" decoding="async"/>
+      <img class="lst-photo-main" src="/assets/img/photo-1560448204-e02f11c3d0e2-d038d967.jpg" alt="" loading="lazy" decoding="async"/>
       <div class="lst-photo-pair">
-        <img class="lst-photo-sm" src="assets/img/photo-1600585154340-be6161a56a0c-63b5a529.jpg" alt="" loading="lazy" decoding="async"/>
-        <img class="lst-photo-sm" src="assets/img/photo-1600047509807-ba8f99d2cdde-2096ea64.jpg" alt="" loading="lazy" decoding="async"/>
+        <img class="lst-photo-sm" src="/assets/img/photo-1600585154340-be6161a56a0c-63b5a529.jpg" alt="" loading="lazy" decoding="async"/>
+        <img class="lst-photo-sm" src="/assets/img/photo-1600047509807-ba8f99d2cdde-2096ea64.jpg" alt="" loading="lazy" decoding="async"/>
       </div>
-      <img class="lst-photo-main" src="assets/img/photo-1600573472591-ee6b68d14c68-40572946.jpg" alt="" loading="lazy" decoding="async"/>
+      <img class="lst-photo-main" src="/assets/img/photo-1600573472591-ee6b68d14c68-40572946.jpg" alt="" loading="lazy" decoding="async"/>
       <div class="lst-photo-pair">
-        <img class="lst-photo-sm" src="assets/img/photo-1600210492486-724fe5c67fb0-8af35943.jpg" alt="" loading="lazy" decoding="async"/>
-        <img class="lst-photo-sm" src="assets/img/photo-1600566752355-35792bedcfea-0200cb4e.jpg" alt="" loading="lazy" decoding="async"/>
+        <img class="lst-photo-sm" src="/assets/img/photo-1600210492486-724fe5c67fb0-8af35943.jpg" alt="" loading="lazy" decoding="async"/>
+        <img class="lst-photo-sm" src="/assets/img/photo-1600566752355-35792bedcfea-0200cb4e.jpg" alt="" loading="lazy" decoding="async"/>
       </div>
-      <img class="lst-photo-main" src="assets/img/photo-1600585153490-76fb20a32601-f5a58abc.jpg" alt="" loading="lazy" decoding="async"/>
+      <img class="lst-photo-main" src="/assets/img/photo-1600585153490-76fb20a32601-f5a58abc.jpg" alt="" loading="lazy" decoding="async"/>
     </div>
     <div class="lst-about">
       <div class="lst-about-sticky">
@@ -2006,14 +2014,14 @@ window.addEventListener('DOMContentLoaded',function(){
       <span class="lst-oh2">&amp; Amenities</span>
     </div>
     <div class="lst-gal-track" id="lstGalTrack">
-      <img class="lst-gal-img" src="assets/img/photo-1600596542815-ffad4c1539a9-1517821a.jpg" alt="Living Room" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1600585154340-be6161a56a0c-6b519b6d.jpg" alt="Bedroom" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1560448204-e02f11c3d0e2-d038d967.jpg" alt="Dining" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1600047509807-ba8f99d2cdde-e2a978e9.jpg" alt="Kitchen" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1600573472591-ee6b68d14c68-40572946.jpg" alt="Study" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1600566752355-35792bedcfea-0eeb8766.jpg" alt="Master Bath" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1607400201515-c2c41c07d307-40391437.jpg" alt="Pool" loading="lazy" decoding="async"/>
-      <img class="lst-gal-img" src="assets/img/photo-1600585153490-76fb20a32601-f5a58abc.jpg" alt="Amenities" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600596542815-ffad4c1539a9-1517821a.jpg" alt="Living Room" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600585154340-be6161a56a0c-6b519b6d.jpg" alt="Bedroom" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1560448204-e02f11c3d0e2-d038d967.jpg" alt="Dining" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600047509807-ba8f99d2cdde-e2a978e9.jpg" alt="Kitchen" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600573472591-ee6b68d14c68-40572946.jpg" alt="Study" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600566752355-35792bedcfea-0eeb8766.jpg" alt="Master Bath" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1607400201515-c2c41c07d307-40391437.jpg" alt="Pool" loading="lazy" decoding="async"/>
+      <img class="lst-gal-img" src="/assets/img/photo-1600585153490-76fb20a32601-f5a58abc.jpg" alt="Amenities" loading="lazy" decoding="async"/>
     </div>
     <div class="lst-gal-nav">
       <div class="lst-gal-progress"><div class="lst-gal-bar" id="lstGalBar"></div></div>
@@ -2026,7 +2034,7 @@ window.addEventListener('DOMContentLoaded',function(){
   <!-- Map -->
   <div class="lst-map-section">
     <div class="lst-map-card">
-      <iframe class="lst-map-iframe" src="https://maps.google.com/maps?q=Four+Seasons+Hotel+Kuala+Lumpur&hl=en&z=15&output=embed" allowfullscreen=""></iframe>
+      <iframe class="lst-map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map" src="https://maps.google.com/maps?q=Four+Seasons+Hotel+Kuala+Lumpur&hl=en&z=15&output=embed" allowfullscreen=""></iframe>
       <div class="lst-map-info">
         <div class="lst-map-info-lbl">Location</div>
         <div class="lst-map-addr-text">145, Jalan Ampang,<br>KLCC, 50450<br>Kuala Lumpur</div>
@@ -2071,13 +2079,13 @@ window.addEventListener('DOMContentLoaded',function(){
   <div class="jn-vid-modal-inner">
     <button class="jn-vid-modal-close" onclick="closeJnVidModal()" aria-label="Close">&times;</button>
     <button class="jn-vid-q" id="jnVidQ" type="button" onclick="toggleVidQuality()" aria-label="Switch video quality">HD</button>
-    <video id="jnVidModalVideo" controls playsinline preload="none" poster="assets/img/team-hero-poster.jpg">
-      <source src="assets/video/team-recruitment.mp4" type="video/mp4"/>
+    <video id="jnVidModalVideo" controls playsinline preload="none" poster="/assets/img/team-hero-poster.jpg">
+      <source src="/assets/video/team-recruitment.mp4" type="video/mp4"/>
     </video>
   </div>
 </div>
 <script>
-var VID_HD={'assets/video/team-recruitment.mp4':'assets/video/team-recruitment-hd.mp4','assets/video/tunku-film.mp4':'assets/video/tunku-film-hd.mp4','assets/video/tunku-home-tour.mp4':'assets/video/tunku-home-tour-hd.mp4'};
+var VID_HD={'/assets/video/team-recruitment.mp4':'/assets/video/team-recruitment-hd.mp4','/assets/video/tunku-film.mp4':'/assets/video/tunku-film-hd.mp4','/assets/video/tunku-home-tour.mp4':'/assets/video/tunku-home-tour-hd.mp4'};
 var VID_SD={};for(var _k in VID_HD)VID_SD[VID_HD[_k]]=_k;
 function canHQ(){
   var c=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
@@ -2087,7 +2095,7 @@ function canHQ(){
 function vidPick(sd){return (canHQ()&&VID_HD[sd])?VID_HD[sd]:sd;}
 function _syncVidQ(){var b=document.getElementById('jnVidQ'),v=document.getElementById('jnVidModalVideo');if(!b||!v)return;var so=v.querySelector('source');var src=so?so.getAttribute('src'):'';var hd=!!VID_SD[src];b.textContent=hd?'HD':'SD';b.classList.toggle('is-hd',hd);b.style.display=(VID_HD[src]||VID_SD[src])?'':'none';}
 function toggleVidQuality(){var v=document.getElementById('jnVidModalVideo');if(!v)return;var so=v.querySelector('source');if(!so)return;var src=so.getAttribute('src');var next=VID_SD[src]||VID_HD[src];if(!next)return;var t=v.currentTime,playing=!v.paused;so.setAttribute('src',next);v.load();v.addEventListener('loadedmetadata',function f(){v.removeEventListener('loadedmetadata',f);try{v.currentTime=t;}catch(e){}if(playing){var p=v.play();if(p&&p.catch)p.catch(function(){});}});v.addEventListener('canplay',function g(){v.removeEventListener('canplay',g);if(t>1&&Math.abs(v.currentTime-t)>1){try{v.currentTime=t;}catch(e){}}});_syncVidQ();}
-function openJnVidModal(src,poster){var m=document.getElementById('jnVidModal');var v=document.getElementById('jnVidModalVideo');if(!m||!v)return;var want=vidPick((typeof src==='string'&&src)?src:'assets/video/team-recruitment.mp4');var so=v.querySelector('source');if(so&&so.getAttribute('src')!==want){so.setAttribute('src',want);v.poster=(typeof poster==='string'&&poster)?poster:'assets/img/team-hero-poster.jpg';v.load();}m.classList.add('open');_syncVidQ();v.currentTime=0;v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});document.body.style.overflow='hidden';}
+function openJnVidModal(src,poster){var m=document.getElementById('jnVidModal');var v=document.getElementById('jnVidModalVideo');if(!m||!v)return;var want=vidPick((typeof src==='string'&&src)?src:'/assets/video/team-recruitment.mp4');var so=v.querySelector('source');if(so&&so.getAttribute('src')!==want){so.setAttribute('src',want);v.poster=(typeof poster==='string'&&poster)?poster:'/assets/img/team-hero-poster.jpg';v.load();}m.classList.add('open');_syncVidQ();v.currentTime=0;v.muted=false;var p=v.play();if(p&&p.catch)p.catch(function(){});document.body.style.overflow='hidden';}
 function openJnLightbox(src,alt){var l=document.getElementById('jnLightbox'),i=document.getElementById('jnLightboxImg');if(!l||!i)return;i.src=src;i.alt=alt||'';l.classList.add('open');}
 function closeJnLightbox(){var l=document.getElementById('jnLightbox');if(l)l.classList.remove('open');}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnLightbox();});
@@ -2136,7 +2144,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
       <span class="pt-hero-h1-wrap"><span class="pt-hero-h1-line">Succeed Together.</span></span>
       <span class="pt-hero-h1-wrap"><span class="pt-hero-h1-line">Partner <em>with Ceci</em></span></span>
     </h1>
-    <div class="pt-hero-img"><img src="assets/img/team-studio-2.jpg" alt="Ceci Lim with her team" style="object-position:center 14%;" loading="lazy" decoding="async"/></div>
+    <div class="pt-hero-img"><img src="/assets/img/team-studio-2.jpg" alt="Ceci Lim with her team" style="object-position:center 14%;" loading="lazy" decoding="async"/></div>
   </div>
 
   <!-- What Clients Say -->
@@ -2144,7 +2152,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
     <div class="pt-testi-label">What Clients Say</div>
     <div class="pt-testi-row">
       <div class="pt-testi-panel active">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1600596542815-ffad4c1539a9-1b685205.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1600596542815-ffad4c1539a9-1b685205.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">01</div>
         <div class="pt-testi-panel-name">Mr. Su (China)</div>
         <div class="pt-testi-panel-content">
@@ -2154,7 +2162,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="pt-testi-panel">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1600585154340-be6161a56a0c-c0ffaab4.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1600585154340-be6161a56a0c-c0ffaab4.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">02</div>
         <div class="pt-testi-panel-name">Danny (Singapore)</div>
         <div class="pt-testi-panel-content">
@@ -2164,7 +2172,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="pt-testi-panel">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1600607687939-ce8a6c25118c-f071a8cc.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1600607687939-ce8a6c25118c-f071a8cc.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">03</div>
         <div class="pt-testi-panel-name">Mr. Teo (Singapore)</div>
         <div class="pt-testi-panel-content">
@@ -2174,7 +2182,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="pt-testi-panel">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1600566753190-17f0baa2a6c3-fde62d43.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1600566753190-17f0baa2a6c3-fde62d43.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">04</div>
         <div class="pt-testi-panel-name">Dr. Raj (Malaysia)</div>
         <div class="pt-testi-panel-content">
@@ -2184,7 +2192,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="pt-testi-panel">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1600047509807-ba8f99d2cdde-cea60b9e.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1600047509807-ba8f99d2cdde-cea60b9e.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">05</div>
         <div class="pt-testi-panel-name">Tan Sri Azman (Malaysia)</div>
         <div class="pt-testi-panel-content">
@@ -2194,7 +2202,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="pt-testi-panel">
-        <div class="pt-testi-panel-bg"><img src="assets/img/photo-1512917774080-9991f1c4c750-e8ff417f.jpg" alt="" loading="lazy" decoding="async"/></div>
+        <div class="pt-testi-panel-bg"><img src="/assets/img/photo-1512917774080-9991f1c4c750-e8ff417f.jpg" alt="" loading="lazy" decoding="async"/></div>
         <div class="pt-testi-panel-num">06</div>
         <div class="pt-testi-panel-name">Amanda Wong (Malaysia)</div>
         <div class="pt-testi-panel-content">
@@ -2243,15 +2251,15 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
     <div class="pt-brand-groups" style="grid-template-columns:repeat(2,1fr);">
       <div><div class="pt-brand-group-lbl">Signature Projects</div><div class="pt-brand-logos">
         <div class="pt-brand-tile"><span style="font-size:.78rem;">Pavilion Square</span></div>
-        <div class="pt-brand-tile"><img src="assets/img/favicons-280efd31.png" alt="Ritz-Carlton Residences" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Ritz-Carlton Residences</span></div>
-        <div class="pt-brand-tile"><img src="assets/img/favicons-43d81e8e.png" alt="Four Seasons Residences" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Four Seasons Residences</span></div>
+        <div class="pt-brand-tile"><img src="/assets/img/favicons-280efd31.png" alt="Ritz-Carlton Residences" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Ritz-Carlton Residences</span></div>
+        <div class="pt-brand-tile"><img src="/assets/img/favicons-43d81e8e.png" alt="Four Seasons Residences" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Four Seasons Residences</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">TRX Residences</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">Pavilion Damansara Heights</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">1Pavilion Collection</span></div>
       </div></div>
       <div><div class="pt-brand-group-lbl">Property Developers</div><div class="pt-brand-logos">
         <div class="pt-brand-tile"><span style="font-size:.78rem;">1Pavilion Collection</span></div>
-        <div class="pt-brand-tile"><img src="assets/img/favicons-2d322b1d.png" alt="Berjaya Properties" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Berjaya Properties</span></div>
+        <div class="pt-brand-tile"><img src="/assets/img/favicons-2d322b1d.png" alt="Berjaya Properties" onerror="this.style.display='none'" loading="lazy" decoding="async"/><span style="font-size:.78rem;">Berjaya Properties</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">Welton Development</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">Venus Assets</span></div>
         <div class="pt-brand-tile"><span style="font-size:.78rem;">Lendlease (TRX)</span></div>
@@ -2261,7 +2269,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
 
   <!-- Why Ceci (moved to bottom) -->
   <div class="pt-why">
-    <div class="pt-why-img"><img src="assets/img/ceci-partners.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/><div class="pt-why-img-ov"></div></div>
+    <div class="pt-why-img"><img src="/assets/img/ceci-partners.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/><div class="pt-why-img-ov"></div></div>
     <div class="pt-why-body">
       <div class="pt-why-label">Why Partner With Ceci</div>
       <h2 class="pt-why-h">Your project deserves<br>a <em>co-pilot</em>, not a contractor.</h2>
@@ -2278,7 +2286,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
 
   <!-- Final CTA — Partner With Us -->
   <div class="cta-banner">
-    <div class="cta-banner-bg" data-nav-theme="dark"><img src="assets/img/tunku-01-exterior.jpg" alt="Lagenda Tunku, Bukit Tunku" loading="lazy" decoding="async"/></div>
+    <div class="cta-banner-bg" data-nav-theme="dark"><img src="/assets/img/tunku-01-exterior.jpg" alt="Lagenda Tunku, Bukit Tunku" loading="lazy" decoding="async"/></div>
     <div class="cta-banner-inner">
       <h2 class="rv">Let's Build<br><em style="color:var(--gp);">Together</em></h2>
       <span class="rv" style="font-size:.78rem;letter-spacing:.44em;text-transform:uppercase;color:var(--gp);">For Developers, Agencies &amp; Bulk Investors</span>
@@ -2292,7 +2300,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
   <footer>
     <div class="fl-w"><svg width="18" height="24" viewBox="0 0 100 132" fill="none"><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="0" y="88" letter-spacing="-4">C</text><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="24" y="88" letter-spacing="-4" transform="translate(0,31)">L</text></svg><div><div class="fl-name">Ceci Lim</div><div class="fl-sub">Group Leader · PropNex Realty KLCC</div></div></div>
     <ul class="flinks"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="join">Join Us</a></li><li><a href="#" data-page="properties">Properties</a></li><li><a href="#" data-page="partners">Partners</a></li></ul>
-    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
     <div class="fcopy">© 2026 Ceci Lim · PropNex Realty KLCC. All rights reserved.</div>
     <div class="flegal"><span>Ceci Lim Chin Chyee &middot; REN 12935</span><span>PropNex Realty Sdn. Bhd. E (1) 1800/1</span><span>Home KLCC Property Consultant Sdn. Bhd. 202001039349 (1395670-W)</span></div>
   </footer>
@@ -2304,8 +2312,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
     <div class="jn-hero">
       <div class="join-hero-bg" id="jnHeroBg">
         <!-- Preview plays silently on loop; click the play button to open the full video in a modal. Swap these sources with the Aspial team-recruitment shoot when delivered. -->
-        <video id="jnHeroVid" autoplay muted loop playsinline preload="auto" data-hq="assets/video/team-hero-loop-hd.mp4" poster="assets/img/team-hero-poster.jpg">
-          <source src="assets/video/team-hero-loop.mp4" type="video/mp4"/>
+        <video id="jnHeroVid" muted loop playsinline preload="none" data-hq="/assets/video/team-hero-loop-hd.mp4" poster="/assets/img/team-hero-poster.jpg">
+          <source src="/assets/video/team-hero-loop.mp4" type="video/mp4"/>
         </video>
         <button type="button" class="jn-hero-playbtn" id="jnHeroPlay" aria-label="Watch recruitment video">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7L8 5z"/></svg>
@@ -2330,7 +2338,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
   <div class="jn-founder">
     <div class="jn-founder-lbl">A Note from Ceci</div>
     <div class="jn-founder-grid">
-      <div class="jn-founder-img"><img id="jnCeciImg" src="assets/img/ceci-joinus.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/></div>
+      <div class="jn-founder-img"><img id="jnCeciImg" src="/assets/img/ceci-joinus.jpg" alt="Ceci Lim" loading="lazy" decoding="async"/></div>
       <div class="jn-founder-right">
         <div class="jn-founder-q">“The agents who thrive here aren’t just chasing commissions — they’re building something <em>lasting</em>. A reputation. A network. A career that speaks for itself long after the transaction closes.”</div>
         <div class="jn-founder-text">
@@ -2356,10 +2364,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
       </div>
     </div>
     <div class="jn-team-acc">
-      <div class="jn-team-panel active" data-idx="0"><img class="jn-team-bgimg" src="assets/img/team-studio-1.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="assets/img/team-studio-1.jpg" alt="Ceci Lim Realty team" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
-      <div class="jn-team-panel" data-idx="1"><img class="jn-team-bgimg" src="assets/img/team-studio-2.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="assets/img/team-studio-2.jpg" alt="Ceci Lim with her team" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
-      <div class="jn-team-panel" data-idx="2"><img class="jn-team-bgimg" src="assets/img/team-gala-2.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="assets/img/team-gala-2.jpg" alt="The team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
-      <div class="jn-team-panel" data-idx="3"><img class="jn-team-bgimg" src="assets/img/team-gala-4.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="assets/img/team-gala-4.jpg" alt="Celebrating at the National Real Estate Awards 2026" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
+      <div class="jn-team-panel active" data-idx="0"><img class="jn-team-bgimg" src="/assets/img/team-studio-1.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="/assets/img/team-studio-1.jpg" alt="Ceci Lim Realty team" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
+      <div class="jn-team-panel" data-idx="1"><img class="jn-team-bgimg" src="/assets/img/team-studio-2.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="/assets/img/team-studio-2.jpg" alt="Ceci Lim with her team" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
+      <div class="jn-team-panel" data-idx="2"><img class="jn-team-bgimg" src="/assets/img/team-gala-2.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="/assets/img/team-gala-2.jpg" alt="The team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
+      <div class="jn-team-panel" data-idx="3"><img class="jn-team-bgimg" src="/assets/img/team-gala-4.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"/><img class="jn-team-img" src="/assets/img/team-gala-4.jpg" alt="Celebrating at the National Real Estate Awards 2026" loading="lazy" decoding="async"/><span class="jn-team-zoom" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>View full</span></div>
     </div>
     <div class="jn-roster">
       <div class="jn-roster-p"><div class="jn-roster-n">Chan Kah Ying</div><div class="jn-roster-r">Team Leader</div></div>
@@ -2393,7 +2401,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
         </div>
       </div>
       <div class="jn-voices-portrait">
-        <div class="jn-voices-portrait-img"><img id="jnVoiceImg" src="assets/img/team-portrait-4.jpg" alt="Ceci Lim Realty team member" loading="lazy" decoding="async"/></div>
+        <div class="jn-voices-portrait-img"><img id="jnVoiceImg" src="/assets/img/team-portrait-4.jpg" alt="Ceci Lim Realty team member" loading="lazy" decoding="async"/></div>
         <div class="jn-voices-portrait-name" id="jnVoiceName">Ceci Lim Realty</div>
         <div class="jn-voices-portrait-role" id="jnVoiceRole">KLCC Team</div>
       </div>
@@ -2418,18 +2426,18 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
       </div>
     </div>
     <div class="jn-sold-wrap"><div class="jn-sold-track" id="jnSoldTrack">
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1600596542815-ffad4c1539a9-1b685205.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">The Residences at Four Seasons</div><div class="jn-sold-card-price">RM 12,800,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">5 Bed</span><span class="jn-sold-card-pill">6 Bath</span><span class="jn-sold-card-pill">6,200 sqft</span></div></div></div>
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1600607687939-ce8a6c25118c-f071a8cc.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KL Sentral</div><div class="jn-sold-card-name">St. Regis Residences KL</div><div class="jn-sold-card-price">RM 8,500,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">4 Bed</span><span class="jn-sold-card-pill">5 Bath</span><span class="jn-sold-card-pill">5,100 sqft</span></div></div></div>
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1600566753190-17f0baa2a6c3-fde62d43.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">YOO8 by Kempinski</div><div class="jn-sold-card-price">RM 5,200,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">3 Bed</span><span class="jn-sold-card-pill">3 Bath</span><span class="jn-sold-card-pill">2,800 sqft</span></div></div></div>
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1600585154340-be6161a56a0c-c0ffaab4.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">Pavilion Suites</div><div class="jn-sold-card-price">RM 6,800,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">3 Bed</span><span class="jn-sold-card-pill">4 Bath</span><span class="jn-sold-card-pill">3,200 sqft</span></div></div></div>
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1600047509807-ba8f99d2cdde-cea60b9e.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">The Binjai On The Park</div><div class="jn-sold-card-price">RM 9,200,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">4 Bed</span><span class="jn-sold-card-pill">5 Bath</span><span class="jn-sold-card-pill">4,800 sqft</span></div></div></div>
-      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="assets/img/photo-1512917774080-9991f1c4c750-e8ff417f.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">10 Stonor Penthouse</div><div class="jn-sold-card-price">RM 15,000,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">5 Bed</span><span class="jn-sold-card-pill">6 Bath</span><span class="jn-sold-card-pill">7,500 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1600596542815-ffad4c1539a9-1b685205.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">The Residences at Four Seasons</div><div class="jn-sold-card-price">RM 12,800,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">5 Bed</span><span class="jn-sold-card-pill">6 Bath</span><span class="jn-sold-card-pill">6,200 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1600607687939-ce8a6c25118c-f071a8cc.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KL Sentral</div><div class="jn-sold-card-name">St. Regis Residences KL</div><div class="jn-sold-card-price">RM 8,500,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">4 Bed</span><span class="jn-sold-card-pill">5 Bath</span><span class="jn-sold-card-pill">5,100 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1600566753190-17f0baa2a6c3-fde62d43.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">YOO8 by Kempinski</div><div class="jn-sold-card-price">RM 5,200,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">3 Bed</span><span class="jn-sold-card-pill">3 Bath</span><span class="jn-sold-card-pill">2,800 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1600585154340-be6161a56a0c-c0ffaab4.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">Pavilion Suites</div><div class="jn-sold-card-price">RM 6,800,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">3 Bed</span><span class="jn-sold-card-pill">4 Bath</span><span class="jn-sold-card-pill">3,200 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1600047509807-ba8f99d2cdde-cea60b9e.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">The Binjai On The Park</div><div class="jn-sold-card-price">RM 9,200,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">4 Bed</span><span class="jn-sold-card-pill">5 Bath</span><span class="jn-sold-card-pill">4,800 sqft</span></div></div></div>
+      <div class="jn-sold-card"><div class="jn-sold-card-img"><div class="jn-sold-badge">Sold</div><img src="/assets/img/photo-1512917774080-9991f1c4c750-e8ff417f.jpg" alt="" loading="lazy" decoding="async"/></div><div class="jn-sold-card-body"><div class="jn-sold-card-tag">Sold · KLCC</div><div class="jn-sold-card-name">10 Stonor Penthouse</div><div class="jn-sold-card-price">RM 15,000,000</div><div class="jn-sold-card-pills"><span class="jn-sold-card-pill">5 Bed</span><span class="jn-sold-card-pill">6 Bath</span><span class="jn-sold-card-pill">7,500 sqft</span></div></div></div>
     </div></div>
   </div>
 
   <!-- CTA -->
   <div class="cta-banner">
-    <div class="cta-banner-bg" data-nav-theme="dark"><img src="assets/img/team-gala-pano.jpg" alt="Ceci Lim and team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/></div>
+    <div class="cta-banner-bg" data-nav-theme="dark"><img src="/assets/img/team-gala-pano.jpg" alt="Ceci Lim and team at the National Real Estate Awards 2026" loading="lazy" decoding="async"/></div>
     <div class="cta-banner-inner">
       <h2 class="rv">Ready to Shape<br>Your <em style="color:var(--gp);">Legacy?</em></h2>
       <span class="rv" style="font-size:.78rem;letter-spacing:.44em;text-transform:uppercase;color:var(--gp);">Your Next Chapter Starts Here</span>
@@ -2440,7 +2448,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
   <footer>
     <div class="fl-w"><svg width="18" height="24" viewBox="0 0 100 132" fill="none"><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="0" y="88" letter-spacing="-4">C</text><text font-family="Cormorant Garamond, serif" font-weight="300" font-size="88" fill="white" x="24" y="88" letter-spacing="-4" transform="translate(0,31)">L</text></svg><div><div class="fl-name">Ceci Lim</div><div class="fl-sub">Group Leader · PropNex Realty KLCC</div></div></div>
     <ul class="flinks"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="join">Join Us</a></li><li><a href="#" data-page="properties">Properties</a></li><li><a href="#" data-page="partners">Partners</a></li></ul>
-    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+    <div class="fl-social" style="display:flex;gap:16px;margin-top:12px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" rel="noopener noreferrer" style="color:rgba(255,255,255,.5);transition:color .3s;" onmouseenter="this.style.color='#c8982a'" onmouseleave="this.style.color='rgba(255,255,255,.5)'"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
     <div class="fcopy">© 2026 Ceci Lim · PropNex Realty KLCC. All rights reserved.</div>
     <div class="flegal"><span>Ceci Lim Chin Chyee &middot; REN 12935</span><span>PropNex Realty Sdn. Bhd. E (1) 1800/1</span><span>Home KLCC Property Consultant Sdn. Bhd. 202001039349 (1395670-W)</span></div>
   </footer>
@@ -2450,7 +2458,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
     <div class="eq-form-grid">
       <!-- Left: WhatsApp + contact info -->
       <div class="eq-form-left">
-        <a href="https://wa.me/60123023448" target="_blank" class="eq-method eq-method-wa" style="margin-bottom:20px;padding:24px;">
+        <a href="https://wa.me/60123023448" target="_blank" rel="noopener noreferrer" class="eq-method eq-method-wa" style="margin-bottom:20px;padding:24px;">
           <div class="eq-method-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
           <div class="eq-method-title">Ceci Lim</div>
           <div class="eq-method-desc">Get an instant response. Message directly for the fastest reply.</div>
@@ -2461,7 +2469,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
           <div class="eq-ci"><div class="eq-ci-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 010 .19 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.1a16 16 0 006 6l.46-.46a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg></div><div class="eq-ci-text"><a href="tel:+60123023448" style="color:inherit;text-decoration:none;">+6012-302 3448</a></div></div>
           <div class="eq-ci"><div class="eq-ci-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="eq-ci-text"><a href="mailto:cecilim@homeklcc.com" style="color:inherit;text-decoration:none;">cecilim@homeklcc.com</a></div></div><div class="eq-ci"><div class="eq-ci-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="eq-ci-text"><a href="mailto:cecilim.cl7@gmail.com" style="color:inherit;text-decoration:none;">cecilim.cl7@gmail.com</a></div></div><div class="eq-ci"><div class="eq-ci-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><div class="eq-ci-text"><a href="https://ceci-lim.iagent.my" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">ceci-lim.iagent.my &middot; iProperty Profile</a></div></div>
           <div class="eq-ci"><div class="eq-ci-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="eq-ci-text">Kuala Lumpur, Malaysia</div></div><div class="eq-legal">REN 12935 &middot; PropNex Realty Sdn. Bhd. E (1) 1800/1<br>Home KLCC Property Consultant Sdn. Bhd. 202001039349 (1395670-W)</div>
-          <div style="display:flex;gap:14px;margin-top:16px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" style="color:var(--gold);"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" style="color:var(--gold);"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
+          <div style="display:flex;gap:14px;margin-top:16px;"><a href="https://www.facebook.com/ceci.lim.3" target="_blank" rel="noopener noreferrer" style="color:var(--gold);"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/ceci_ccl" target="_blank" rel="noopener noreferrer" style="color:var(--gold);"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div>
         </div>
 
       </div>
@@ -2469,12 +2477,14 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeJnVidMo
       <div class="eq-form-right">
         <div class="eq-form-lbl">Email Enquiry</div>
         <h2 class="eq-form-h" style="margin-top:8px;">Send Us a<br><em>Message</em></h2>
-        <form class="eq-form" onsubmit="return false;">
-          <div class="eq-frow"><div class="eq-ff"><label>First Name</label><input type="text" placeholder="Wei Ming"/></div><div class="eq-ff"><label>Last Name</label><input type="text" placeholder="Tan"/></div></div>
-          <div class="eq-frow"><div class="eq-ff"><label>Email</label><input type="email" placeholder="your@email.com"/></div><div class="eq-ff"><label>Phone</label><input type="tel" placeholder="+60 12 xxx xxxx"/></div></div>
-          <div class="eq-ff"><label>Interest</label><select><option value="">Select your interest</option><option>Buy a luxury property</option><option>Sell my property</option><option>Investment advisory</option><option>Off-market listings</option><option>General enquiry</option><option>Join the team</option><option>Business proposal / Partnering</option></select></div>
-          <div class="eq-ff"><label>Message</label><textarea placeholder="Tell us about your ideal property or requirements..."></textarea></div>
+        <form class="eq-form" id="eqForm" novalidate>
+          <div class="eq-frow"><div class="eq-ff"><label for="eqFirst">First Name</label><input id="eqFirst" name="first_name" type="text" placeholder="Wei Ming" autocomplete="given-name" maxlength="80" required/></div><div class="eq-ff"><label for="eqLast">Last Name</label><input id="eqLast" name="last_name" type="text" placeholder="Tan" autocomplete="family-name" maxlength="80"/></div></div>
+          <div class="eq-frow"><div class="eq-ff"><label for="eqEmail">Email</label><input id="eqEmail" name="email" type="email" placeholder="your@email.com" autocomplete="email" maxlength="160" required/></div><div class="eq-ff"><label for="eqPhone">Phone</label><input id="eqPhone" name="phone" type="tel" placeholder="+60 12 xxx xxxx" autocomplete="tel" maxlength="40"/></div></div>
+          <div class="eq-ff"><label for="eqInterest">Interest</label><select id="eqInterest" name="interest"><option value="">Select your interest</option><option>Buy a luxury property</option><option>Sell my property</option><option>Investment advisory</option><option>Off-market listings</option><option>General enquiry</option><option>Join the team</option><option>Business proposal / Partnering</option></select></div>
+          <div class="eq-ff"><label for="eqMsg">Message</label><textarea id="eqMsg" name="message" placeholder="Tell us about your ideal property or requirements..." maxlength="4000" required></textarea></div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;"/>
           <button type="submit" class="eq-submit">Send Enquiry</button>
+          <div class="eq-status" id="eqStatus" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -3196,18 +3206,18 @@ var LISTING_DATA=[
     mapQuery:"26+Jalan+Tunku+Bukit+Tunku+Kuala+Lumpur",
     nearbyPoints:["Bukit Tunku, minutes from KLCC","Near Taman Tugu & Perdana Botanical Gardens","Quick access to Jalan Duta & Jalan Parlimen"],
     externalUrl:"",
-    video:"assets/video/tunku-film.mp4",
-    videoTour:"assets/video/tunku-home-tour.mp4",
-    heroImg:"assets/img/tunku-01-exterior.jpg",
-    thumb2:"assets/img/tunku-06-villa.jpg",
-    thumb3:"assets/img/tunku-07-kitchen.jpg",
+    video:"/assets/video/tunku-film.mp4",
+    videoTour:"/assets/video/tunku-home-tour.mp4",
+    heroImg:"/assets/img/tunku-01-exterior.jpg",
+    thumb2:"/assets/img/tunku-06-villa.jpg",
+    thumb3:"/assets/img/tunku-07-kitchen.jpg",
     gallery:[
-      "assets/img/tunku-02-aerial.jpg",
-      "assets/img/tunku-08-lounge.jpg",
-      "assets/img/tunku-10-dining.jpg",
-      "assets/img/tunku-09-view.jpg",
-      "assets/img/tunku-11-bedroom.jpg",
-      "assets/img/tunku-03-living.jpg"
+      "/assets/img/tunku-02-aerial.jpg",
+      "/assets/img/tunku-08-lounge.jpg",
+      "/assets/img/tunku-10-dining.jpg",
+      "/assets/img/tunku-09-view.jpg",
+      "/assets/img/tunku-11-bedroom.jpg",
+      "/assets/img/tunku-03-living.jpg"
     ]
   },
   {
@@ -3233,18 +3243,18 @@ var LISTING_DATA=[
     mapQuery:"Pavilion+Square+Residences+Kuala+Lumpur",
     nearbyPoints:["Bukit Bintang, Golden Triangle KL","Link-bridge to Pavilion KL mall","Walk to Raja Chulan Monorail & Bukit Bintang MRT"],
     externalUrl:"https://homeklcc.com/property/pavilion-square/",
-    heroImg:"assets/img/pavilion-square-01-tower.jpg",
-    thumb2:"assets/img/pavilion-square-02-skypool.jpg",
-    thumb3:"assets/img/pavilion-square-03-skygarden.jpg",
+    heroImg:"/assets/img/pavilion-square-01-tower.jpg",
+    thumb2:"/assets/img/pavilion-square-02-skypool.jpg",
+    thumb3:"/assets/img/pavilion-square-03-skygarden.jpg",
     gallery:[
-      "assets/img/pavilion-square-04-facade.jpg",
-      "assets/img/pavilion-square-05-lobby.jpg",
-      "assets/img/pavilion-square-06-clublounge.jpg",
-      "assets/img/pavilion-square-07-gym.jpg",
-      "assets/img/pavilion-square-08-sportslounge.jpg",
-      "assets/img/pavilion-square-09-arrival.jpg",
-      "assets/img/pavilion-square-10-retail.jpg",
-      "assets/img/pavilion-square-11-street.jpg"
+      "/assets/img/pavilion-square-04-facade.jpg",
+      "/assets/img/pavilion-square-05-lobby.jpg",
+      "/assets/img/pavilion-square-06-clublounge.jpg",
+      "/assets/img/pavilion-square-07-gym.jpg",
+      "/assets/img/pavilion-square-08-sportslounge.jpg",
+      "/assets/img/pavilion-square-09-arrival.jpg",
+      "/assets/img/pavilion-square-10-retail.jpg",
+      "/assets/img/pavilion-square-11-street.jpg"
     ]
   },
   {
@@ -3270,17 +3280,17 @@ var LISTING_DATA=[
     mapQuery:"Ritz-Carlton+Residences+Kuala+Lumpur+Jalan+Sultan+Ismail",
     nearbyPoints:["Jalan Sultan Ismail, Golden Triangle KL","5-min walk to KLCC Petronas Twin Towers","Raja Chulan Monorail at the doorstep"],
     externalUrl:"https://homeklcc.com/property/the-ritz-carlton-residences/",
-    heroImg:"assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg",
-    thumb2:"assets/img/Ritz-Carlton-Resdences-Type-Hanna-31-qq7z1zxmwwcgfcbfovctx64-de86ddde.jpg",
-    thumb3:"assets/img/RCR_Lobby-b17ee625.jpg",
+    heroImg:"/assets/img/RCR-Facade-01-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-6af96641.jpg",
+    thumb2:"/assets/img/Ritz-Carlton-Resdences-Type-Hanna-31-qq7z1zxmwwcgfcbfovctx64-de86ddde.jpg",
+    thumb3:"/assets/img/RCR_Lobby-b17ee625.jpg",
     gallery:[
-      "assets/img/RCR-Open-Terrance_Web-01-qq7z1w6a5k7b4wgwatqbn72v3xfevux2jll-c885336f.jpg",
-      "assets/img/RCR-Residence-Club-Lounge-02-qq7yyix3nxlbj7d0yvbg7joeh812awj-bced13a4.jpg",
-      "assets/img/RCR-GYM-02-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-b5353d05.jpg",
-      "assets/img/Typical_Type-AB-1536x864-1-b7239e23.jpg",
-      "assets/img/Typical_Type-CD-1536x864-1-1998adde.jpg",
-      "assets/img/Typical_Type-EF-1536x864-1-d4d6c892.jpg",
-      "assets/img/Typical_Type-GH-1536x864-1-e50fd578.jpg"
+      "/assets/img/RCR-Open-Terrance_Web-01-qq7z1w6a5k7b4wgwatqbn72v3xfevux2jll-c885336f.jpg",
+      "/assets/img/RCR-Residence-Club-Lounge-02-qq7yyix3nxlbj7d0yvbg7joeh812awj-bced13a4.jpg",
+      "/assets/img/RCR-GYM-02-qq7z1v8fyq60tai9gbbp2pbeijk1o5tc7gy4cu08eg-b5353d05.jpg",
+      "/assets/img/Typical_Type-AB-1536x864-1-b7239e23.jpg",
+      "/assets/img/Typical_Type-CD-1536x864-1-1998adde.jpg",
+      "/assets/img/Typical_Type-EF-1536x864-1-d4d6c892.jpg",
+      "/assets/img/Typical_Type-GH-1536x864-1-e50fd578.jpg"
     ]
   },
   {
@@ -3306,16 +3316,16 @@ var LISTING_DATA=[
     mapQuery:"Four+Seasons+Place+Kuala+Lumpur+Jalan+Ampang",
     nearbyPoints:["KLCC, Kuala Lumpur","Opposite KLCC Park & Twin Towers","3-min walk to KLCC LRT Station"],
     externalUrl:"https://homeklcc.com/property/four-seasons-private-residences-klcc/",
-    heroImg:"assets/img/KUA_146_original-3f8f8b2b.jpg",
-    thumb2:"assets/img/KUA_166_original-5aa5f50f.jpg",
-    thumb3:"assets/img/KLP_001_original-9c94a8af.jpg",
+    heroImg:"/assets/img/KUA_146_original-3f8f8b2b.jpg",
+    thumb2:"/assets/img/KUA_166_original-5aa5f50f.jpg",
+    thumb3:"/assets/img/KLP_001_original-9c94a8af.jpg",
     gallery:[
-      "assets/img/KUA_108_aspect16x9-1d2ed735.jpg",
-      "assets/img/KUA_227_aspect16x9-ee7a9cbc.jpg",
-      "assets/img/KUA_272_aspect16x9-63d0af2d.jpg",
-      "assets/img/fs-D1-e1713497657246-103d1a3d.jpg",
-      "assets/img/fs-TypeC3-e1713497674349-c5c5dbf8.jpg",
-      "assets/img/fs-TypeC1-e1713497638588-b8dd4d4c.jpg"
+      "/assets/img/KUA_108_aspect16x9-1d2ed735.jpg",
+      "/assets/img/KUA_227_aspect16x9-ee7a9cbc.jpg",
+      "/assets/img/KUA_272_aspect16x9-63d0af2d.jpg",
+      "/assets/img/fs-D1-e1713497657246-103d1a3d.jpg",
+      "/assets/img/fs-TypeC3-e1713497674349-c5c5dbf8.jpg",
+      "/assets/img/fs-TypeC1-e1713497638588-b8dd4d4c.jpg"
     ]
   },
   {
@@ -3341,14 +3351,14 @@ var LISTING_DATA=[
     mapQuery:"TRX+Residences+Tun+Razak+Exchange+Kuala+Lumpur",
     nearbyPoints:["Tun Razak Exchange (TRX), Kuala Lumpur","70m to TRX MRT Interchange","Direct SMART Tunnel & MEX Highway access"],
     externalUrl:"https://knightfrankpropertyhub.com/project/trx",
-    heroImg:"assets/img/trx_1-882cb621.jpg",
-    thumb2:"assets/img/trx_3-975d286c.jpg",
-    thumb3:"assets/img/trx_2-d57aa09b.jpg",
+    heroImg:"/assets/img/trx_1-882cb621.jpg",
+    thumb2:"/assets/img/trx_3-975d286c.jpg",
+    thumb3:"/assets/img/trx_2-d57aa09b.jpg",
     gallery:[
-      "assets/img/trx_4-9efad41f.jpg",
-      "assets/img/trx_2-d57aa09b.jpg",
-      "assets/img/trx_3-975d286c.jpg",
-      "assets/img/trx_1-882cb621.jpg"
+      "/assets/img/trx_4-9efad41f.jpg",
+      "/assets/img/trx_2-d57aa09b.jpg",
+      "/assets/img/trx_3-975d286c.jpg",
+      "/assets/img/trx_1-882cb621.jpg"
     ]
   },
   {
@@ -3374,17 +3384,17 @@ var LISTING_DATA=[
     mapQuery:"Pavilion+Damansara+Heights+Kuala+Lumpur",
     nearbyPoints:["Damansara Heights, Kuala Lumpur","Onsite Pavilion Damansara Heights MRT Station","2 stops to KL Sentral · 5 to Bukit Bintang"],
     externalUrl:"https://klluxuryresidences.com/pavilion-damansara-heights/",
-    heroImg:"assets/img/Image1-893x1024-a631704b.jpg",
-    thumb2:"assets/img/Image5-893x1024-7c0d9e18.webp",
-    thumb3:"assets/img/TheCourtYard-c443876c.jpg",
+    heroImg:"/assets/img/Image1-893x1024-a631704b.jpg",
+    thumb2:"/assets/img/Image5-893x1024-7c0d9e18.webp",
+    thumb3:"/assets/img/TheCourtYard-c443876c.jpg",
     gallery:[
-      "assets/img/Image2-893x1024-ffee96d1.jpg",
-      "assets/img/Image3-893x1024-56eaf26d.jpg",
-      "assets/img/Image4-893x1024-4c198031.webp",
-      "assets/img/Image6-893x1024-0e8cb7fd.webp",
-      "assets/img/Image7-893x1024-a1e823a4.webp",
-      "assets/img/Image8-893x1024-4edcf837.webp",
-      "assets/img/TheSky-e0c91996.jpg"
+      "/assets/img/Image2-893x1024-ffee96d1.jpg",
+      "/assets/img/Image3-893x1024-56eaf26d.jpg",
+      "/assets/img/Image4-893x1024-4c198031.webp",
+      "/assets/img/Image6-893x1024-0e8cb7fd.webp",
+      "/assets/img/Image7-893x1024-a1e823a4.webp",
+      "/assets/img/Image8-893x1024-4edcf837.webp",
+      "/assets/img/TheSky-e0c91996.jpg"
     ]
   }
 ];
@@ -4129,7 +4139,7 @@ function initJoinPage(){
   });
 
   /* Carousel */
-  var vImgs=['assets/img/team-portrait-4.jpg','assets/img/team-portrait-3.jpg','assets/img/team-portrait-1.jpg','assets/img/team-portrait-2.jpg'];
+  var vImgs=['/assets/img/team-portrait-4.jpg','/assets/img/team-portrait-3.jpg','/assets/img/team-portrait-1.jpg','/assets/img/team-portrait-2.jpg'];
   var vNames=['Ceci Lim Realty','Ceci Lim Realty','Ceci Lim Realty','Ceci Lim Realty'];
   var vRoles=['KLCC Team','KLCC Team','KLCC Team','KLCC Team'];
   if(!pg._jnC){
@@ -4268,8 +4278,70 @@ function initJoinPage(){
     if(v.readyState>=3)fire();else{v.addEventListener('canplaythrough',fire);v.addEventListener('playing',fire);}
     setTimeout(fire,2500+i*600);
   }
-  function start(){document.querySelectorAll('video[data-hq]').forEach(arm);}
+  /* Only the page on screen plays its loop. Loops on hidden pages are paused, and their files
+     (light and HD) are not fetched until that page is first opened. */
+  function sync(){
+    document.querySelectorAll('.page video[loop]').forEach(function(v){
+      var pg=v.closest('.page');
+      if(pg&&pg.classList.contains('active')){
+        if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+        if(v.hasAttribute('data-hq')&&!v._armed){v._armed=true;arm(v,0);}
+      }else if(!v.paused){try{v.pause();}catch(e){}}
+    });
+  }
+  function start(){
+    sync();
+    if(window.MutationObserver){
+      var mo=new MutationObserver(sync);
+      document.querySelectorAll('.page').forEach(function(pg){mo.observe(pg,{attributes:true,attributeFilter:['class']});});
+    }
+  }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+<script>
+/* Enquiry form. Sends through the site's own /api/enquiry (branded email) when that is set
+   up on Vercel; otherwise through FormSubmit (formsubmit.co), a form-to-email relay that
+   needs no account. The very first message ever sent makes
+   FormSubmit email ENQUIRY_TO an activation link; enquiries are delivered once that link
+   has been clicked. If sending fails the visitor is pointed to WhatsApp instead. */
+(function(){
+  var ENQUIRY_TO='cecilim@homeklcc.com', ENQUIRY_CC='cecilim.cl7@gmail.com';
+  var form=document.getElementById('eqForm'); if(!form)return;
+  var status=document.getElementById('eqStatus'), btn=form.querySelector('.eq-submit');
+  function say(cls,text,wa){
+    status.className='eq-status'+(cls?' '+cls:''); status.textContent=text;
+    if(wa){var a=document.createElement('a');a.href='https://wa.me/60123023448';a.target='_blank';a.rel='noopener noreferrer';a.textContent='message Ceci on WhatsApp';status.appendChild(a);status.appendChild(document.createTextNode('.'));}
+  }
+  function val(n){return (form.elements[n].value||'').trim();}
+  form.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('eq-bad');});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(val('_honey'))return;
+    var bad=[];
+    if(!val('first_name'))bad.push('first_name');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email')))bad.push('email');
+    if(!val('message'))bad.push('message');
+    ['first_name','email','message'].forEach(function(n){form.elements[n].classList.toggle('eq-bad',bad.indexOf(n)>-1);});
+    if(bad.length){say('err','Please fill in your first name, a valid email and a message.');form.elements[bad[0]].focus();return;}
+    var name=(val('first_name')+' '+val('last_name')).trim();
+    var body={name:name,email:val('email'),phone:val('phone')||'-',interest:val('interest')||'-',message:val('message'),
+      _subject:'Website enquiry from '+name,_replyto:val('email'),_template:'table',_captcha:'false'};
+    if(ENQUIRY_CC)body._cc=ENQUIRY_CC;
+    btn.disabled=true;var label=btn.textContent;btn.textContent='Sending\u2026';say('','');
+    function post(url,payload){
+      var ctl=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(ctl)ctl.abort();},20000);
+      return fetch(url,{method:'POST',signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+        .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error(j.message||j.error||r.status);});})
+        .then(function(){clearTimeout(timer);},function(err){clearTimeout(timer);throw err;});
+    }
+    /* 1) The site's own sender (branded email). 2) If that is not set up or fails, FormSubmit. */
+    post('/api/enquiry',{name:name,email:val('email'),phone:val('phone'),interest:val('interest'),message:val('message')})
+      .catch(function(){return post('https://formsubmit.co/ajax/'+ENQUIRY_TO,body);})
+      .then(function(){form.reset();say('ok','Thank you \u2014 your enquiry has been sent. Ceci will be in touch shortly.');})
+      .catch(function(){say('err','Sorry, your message could not be sent. Please try again or ',true);})
+      .then(function(){btn.disabled=false;btn.textContent=label;});
+  });
 })();
 </script>
 </body>

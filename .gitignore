@@ -2,3 +2,7 @@
 .claude/
 _backups/
 _docs/
+.vercel
+.env*
+node_modules
+dist

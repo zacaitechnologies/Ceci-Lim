@@ -1,0 +1,15 @@
+# Source material kept in the repo but not used by the live page
+/16145989-hd_1920_1080_30fps.mp4
+/Untitled design-5.png
+/VBLV1852-x.jpg
+/VBLV1894-x.jpg
+/house_opt.png
+/house_opt.webp
+/public/assets/video/hero-tunku.mp4
+/public/assets/video/hero-tunku-hd.mp4
+/README.md
+node_modules
+dist
+_backups
+_docs
+.claude
