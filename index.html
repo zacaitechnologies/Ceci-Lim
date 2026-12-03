@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-MY">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
@@ -7,6 +7,12 @@
 <meta name="description" content="Ceci Lim Chin Chyee — Group Leader, PropNex Realty KLCC. 13 years advising buyers, investors and developers across Kuala Lumpur's KLCC luxury property market."/>
 <meta name="author" content="Ceci Lim Chin Chyee"/>
 <link rel="canonical" href="https://www.cecilim.com/"/>
+<link rel="alternate" hreflang="en-MY" href="https://www.cecilim.com/"/>
+<link rel="alternate" hreflang="x-default" href="https://www.cecilim.com/"/>
+<meta name="geo.region" content="MY-14"/>
+<meta name="geo.placename" content="Kuala Lumpur"/>
+<meta name="geo.position" content="3.1579;101.7116"/>
+<meta name="ICBM" content="3.1579, 101.7116"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <script type="application/ld+json">
 {
@@ -53,6 +59,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Ceci Lim"/>
+<meta property="og:locale" content="en_MY"/>
 <meta property="og:title" content="Ceci Lim — Group Leader, PropNex Realty KLCC"/>
 <meta property="og:description" content="KLCC luxury property advisory — buying, selling, leasing and investment strategy, backed by 13 years of market data and RM 233M+ in transacted GDV."/>
 <meta property="og:url" content="https://www.cecilim.com/"/>
@@ -2606,13 +2613,18 @@ function doReveal(){
   var tl=gsap.timeline();
   tl.to('.ld-sub',{opacity:1,duration:.22,ease:'power2.out'})
     .to('.ld-bar',{width:'100%',duration:1.5,ease:'power1.inOut'},0)
-    .call(function(){app.style.visibility='visible';})
+    .call(function(){
+      /* On an inner address, keep the curtain down so the home section never flashes. */
+      if(_routeFromPath(location.pathname).page!=='home')gsap.set('#wipe',{scaleY:1,transformOrigin:'bottom center'});
+      app.style.visibility='visible';
+    })
     .to('#loader',{opacity:0,duration:.28,ease:'power2.inOut'})
     .set('#loader',{display:'none'})
     .call(function(){
       startHero();
       initST(document.getElementById('p-home'));
       initDynamicNav();
+      _applyInitialRoute();
     });
 }
 /* Reveal as soon as the page is usable — fonts ready and the hero video has a
@@ -2760,27 +2772,65 @@ function initStackScroll(scroller){
 
 var curPage='home';
 var _histNav=false;
+var _instantWipe=false;
+/* Every section has its own address (/properties, /properties/<project>, /contact ...), so
+   it can be linked to, bookmarked and listed by search engines. The titles and
+   descriptions come from seo/routes.js through window.__SEO. */
+var PAGE_PATH={home:'/',properties:'/properties',partners:'/partners',join:'/join-us',enquire:'/contact'};
+/* Must stay identical to slugify() in seo/routes.js. */
+function _slug(n){return String(n).replace(/<[^>]+>/g,' ').replace(/&[a-z]+;/g,' ').toLowerCase().replace(/^\s*the\s+/,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+function _cleanPath(p){return (p||'/').replace(/\/index\.html$/,'').replace(/\.html$/,'').replace(/\/+$/,'')||'/';}
+function _pathFor(st){
+  if(st.page==='listing'){var d=LISTING_DATA.find(function(p){return p.id===st.id;});return d?'/properties/'+_slug(d.name):'/properties';}
+  return PAGE_PATH[st.page]||'/';
+}
+function _routeFromPath(path){
+  path=_cleanPath(path);
+  var m=path.match(/^\/properties\/([^\/]+)$/);
+  if(m){var d=LISTING_DATA.find(function(p){return _slug(p.name)===m[1];});return d?{page:'listing',id:d.id}:{page:'properties'};}
+  for(var k in PAGE_PATH)if(PAGE_PATH[k]===path)return {page:k};
+  return {page:'home'};
+}
+function _applyMeta(path){
+  var m=(window.__SEO||{})[_cleanPath(path)];if(!m)return;
+  document.title=m.t;
+  var c=document.querySelector('link[rel="canonical"]');if(c)c.setAttribute('href',m.u);
+  var d=document.querySelector('meta[name="description"]');if(d)d.setAttribute('content',m.d);
+}
 function _pushNav(st){
   if(_histNav||!window.history||!history.pushState)return;
   var cur=history.state||{};
   if(cur.page===st.page&&cur.id===st.id)return;
-  history.pushState(st,'',st.page==='home'?location.pathname:'#'+(st.page==='listing'?'project-'+st.id:st.page));
+  var path=_pathFor(st);
+  history.pushState(st,'',path);
+  _applyMeta(path);
 }
 window.addEventListener('popstate',function(e){
-  var st=e.state||{page:'home'};
+  var st=e.state||_routeFromPath(location.pathname);
   _histNav=true;
   try{ if(st.page==='listing'&&st.id)openListing(st.id); else goTo(st.page||'home'); }
   finally{ _histNav=false; }
+  _applyMeta(location.pathname);
 });
-if(window.history&&history.replaceState)history.replaceState({page:'home'},'',location.pathname);
+/* Opening the site on an inner address: go straight to that section behind the loader. */
+function _applyInitialRoute(){
+  var st=_routeFromPath(location.pathname);
+  if(window.history&&history.replaceState)history.replaceState(st,'',location.pathname+location.search);
+  _applyMeta(location.pathname);
+  if(st.page==='home')return;
+  _histNav=true;_instantWipe=true;
+  try{ if(st.page==='listing')openListing(st.id); else goTo(st.page); }
+  finally{ _histNav=false;_instantWipe=false; }
+}
 function goTo(target){
   if(target===curPage)return;
   if(target!=='listing')_pushNav({page:target});
   var wipe=document.getElementById('wipe');
   var wl=document.getElementById('wipeLogo');
-  gsap.set(wipe,{scaleY:0,transformOrigin:'bottom center'});
+  var inst=_instantWipe;
+  gsap.set(wipe,{scaleY:inst?1:0,transformOrigin:'bottom center'});
   wipe.style.pointerEvents='all';
-  gsap.to(wipe,{scaleY:1,duration:.35,ease:'power3.in',onComplete:function(){
+  gsap.to(wipe,{scaleY:1,duration:inst?0:.35,ease:'power3.in',onComplete:function(){
     gsap.to(wl,{opacity:1,scale:1,duration:.25,ease:'back.out(1.4)'});
     setTimeout(function(){
       document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
@@ -2839,7 +2889,7 @@ function goTo(target){
       setTimeout(function(){if(window._navUpdate)window._navUpdate(true);
         if(target==='partners'||target==='enquire'){var n=document.getElementById('nav');if(n){n.classList.remove('glass-dark','over');n.classList.add('glass-light');}}
       },60);
-    },400);
+    },inst?0:400);
   }});
 }
 
@@ -3794,7 +3844,8 @@ function openListing(id){
   if(pg){
     var setText=function(sel,val){var el=pg.querySelector(sel);if(el)el.textContent=val;};
     var setHTML=function(sel,val){var el=pg.querySelector(sel);if(el)el.innerHTML=val;};
-    var heroImg=pg.querySelector('#lstHeroImg');if(heroImg)heroImg.src=d.heroImg;
+    var altName=d.name.replace(/<br>/g,' ');
+    var heroImg=pg.querySelector('#lstHeroImg');if(heroImg){heroImg.src=d.heroImg;heroImg.alt=altName;}
     setText('#lstBadge',d.badge);
     setHTML('#lstTitle',d.name);
     setText('#lstAddr',d.address);
@@ -3807,17 +3858,17 @@ function openListing(id){
     if(photosEl){
       var g=d.gallery||[];
       photosEl.innerHTML=
-        '<img class="lst-photo-main" src="'+d.heroImg+'" alt="" loading="lazy" decoding="async"/>'+
+        '<img class="lst-photo-main" src="'+d.heroImg+'" alt="'+altName+'" loading="lazy" decoding="async"/>'+
         '<div class="lst-photo-pair">'+
-          '<img class="lst-photo-sm" src="'+d.thumb2+'" alt="" loading="lazy" decoding="async"/>'+
-          '<img class="lst-photo-sm" src="'+d.thumb3+'" alt="" loading="lazy" decoding="async"/>'+
+          '<img class="lst-photo-sm" src="'+d.thumb2+'" alt="'+altName+'" loading="lazy" decoding="async"/>'+
+          '<img class="lst-photo-sm" src="'+d.thumb3+'" alt="'+altName+'" loading="lazy" decoding="async"/>'+
         '</div>'+
-        (g[0]?'<img class="lst-photo-main" src="'+g[0]+'" alt="" loading="lazy" decoding="async"/>':'')+
+        (g[0]?'<img class="lst-photo-main" src="'+g[0]+'" alt="'+altName+'" loading="lazy" decoding="async"/>':'')+
         ((g[1]||g[2])?'<div class="lst-photo-pair">'+
-          (g[1]?'<img class="lst-photo-sm" src="'+g[1]+'" alt="" loading="lazy" decoding="async"/>':'')+
-          (g[2]?'<img class="lst-photo-sm" src="'+g[2]+'" alt="" loading="lazy" decoding="async"/>':'')+
+          (g[1]?'<img class="lst-photo-sm" src="'+g[1]+'" alt="'+altName+'" loading="lazy" decoding="async"/>':'')+
+          (g[2]?'<img class="lst-photo-sm" src="'+g[2]+'" alt="'+altName+'" loading="lazy" decoding="async"/>':'')+
         '</div>':'')+
-        (g[3]?'<img class="lst-photo-main" src="'+g[3]+'" alt="" loading="lazy" decoding="async"/>':'');
+        (g[3]?'<img class="lst-photo-main" src="'+g[3]+'" alt="'+altName+'" loading="lazy" decoding="async"/>':'');
     }
     // Features
     var tagsEl=pg.querySelector('.lst-feat-tags');
@@ -3842,7 +3893,7 @@ function openListing(id){
     }
     // Gallery
     var gal=pg.querySelector('#lstGalTrack');
-    if(gal)gal.innerHTML=([d.heroImg,d.thumb2,d.thumb3].concat(d.gallery||[])).map(function(src){return '<img class="lst-gal-img" src="'+src+'" alt="" loading="lazy" decoding="async"/>';}).join('');
+    if(gal)gal.innerHTML=([d.heroImg,d.thumb2,d.thumb3].concat(d.gallery||[])).map(function(src){return '<img class="lst-gal-img" src="'+src+'" alt="'+altName+'" loading="lazy" decoding="async"/>';}).join('');
     // Map
     var mapFrame=pg.querySelector('.lst-map-iframe');
     if(mapFrame){
